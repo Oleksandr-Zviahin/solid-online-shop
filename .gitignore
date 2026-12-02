@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Unit test / coverage reports
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+tests/coverage_reports/
+
+# Flask stuff:
+instance/
+
+# Logs
+*.log
+
+# dotenv
+.env
+
+# virtualenv
+.venv
+venv/
+ENV/
+
+# mypy
+.mypy_cache/
+
+# Idea PyCharm / VS Code
+.idea/
+.vscode/
+
+# mac
+.DS_Store
