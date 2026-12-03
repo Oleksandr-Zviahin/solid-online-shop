@@ -5,7 +5,13 @@ from pydantic import ValidationError
 from domain import exceptions
 
 STATUS_CODES = {
-
+    exceptions.CartNotFound: 404,
+    exceptions.CartAlreadyPaid: 409,
+    exceptions.CartAbandoned: 409,
+    exceptions.PaymentInProgress: 409,
+    exceptions.CartEmpty: 422,
+    exceptions.PaymentMethodNotFound: 422,
+    exceptions.PaymentProviderUnavailable: 502,
 }
 
 
