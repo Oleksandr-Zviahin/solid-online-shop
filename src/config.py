@@ -26,6 +26,7 @@ def _bool(name, default=False):
 APP_ENV = _str("APP_ENV", "development")
 DEBUG = _bool("APP_DEBUG", False)
 LOG_LEVEL = _str("APP_LOG_LEVEL", "INFO")
+API_TOKEN = _str("APP_API_TOKEN", "local-dev-token")
 
 # SHOP_DB
 DB_CONFIG = dict(
